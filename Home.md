@@ -1,1 +1,1 @@
-Welcome to the salaamustadz.github.io wiki!
+Welcome to the SalaamUstadz
