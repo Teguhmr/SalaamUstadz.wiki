@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Teguhmr/SalaamUstadz/master/2.png" width="120"/>
+<img src="https://raw.githubusercontent.com/Teguhmr/SalaamUstadz/master/2.png" width="500"/>
 
 <div align="left">
 
