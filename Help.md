@@ -1,1 +1,1 @@
-Help
+Jika Anda memiliki pertanyaan lebih lanjut atau memerlukan bantuan tambahan, jangan ragu untuk menghubungi kami di salaamustadz@gmail.com. Tim kami siap membantu Anda dengan setiap pertanyaan atau masalah yang mungkin Anda hadapi. Terima kasih atas dukungan dan kepercayaan Anda kepada kami.
