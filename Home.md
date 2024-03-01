@@ -7,3 +7,5 @@ Salaam Ustadz adalah sebuah inovatif layanan aplikasi konsultasi keagamaan yang 
 
 Kami berkomitmen untuk menyediakan platform yang aman dan terpercaya bagi pengguna untuk berdialog tentang berbagai aspek kehidupan keagamaan mereka. Melalu
 i Salaam Ustadz, pengguna dapat dengan nyaman mengajukan pertanyaan, mendapatkan nasehat keagamaan, serta mengeksplorasi pemahaman agama Islam secara lebih mendalam. Kami percaya bahwa melalui teknologi, kami dapat memfasilitasi konektivitas antara para pencari ilmu dan ahli agama, serta memberikan kontribusi positif dalam memperkuat landasan spiritual masyarakat. Salaam Ustadz, menjadi panduan kehidupan keagamaan Anda.
+
+<div align="left">
