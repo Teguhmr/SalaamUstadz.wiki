@@ -1,4 +1,7 @@
-<img src="https://raw.githubusercontent.com/Teguhmr/SalaamUstadz/master/2.png" width="48">
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Teguhmr/SalaamUstadz/master/2.png" width="48"/>
+
 ### Tentang Kami
 Salaam Ustadz adalah sebuah inovatif layanan aplikasi konsultasi keagamaan yang dikembangkan oleh UIN Syarif Hidayatullah Jakarta. Dengan didukung oleh keahlian dan keilmuan dari para ustadz dan cendekiawan agama terkemuka di universitas ini, aplikasi ini bertujuan untuk memberikan bimbingan spiritual dan jawaban atas pertanyaan keagamaan secara mudah, cepat, dan akurat. 
 
