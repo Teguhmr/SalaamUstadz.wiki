@@ -28,3 +28,24 @@ i Salaam Ustadz, pengguna dapat dengan nyaman mengajukan pertanyaan, mendapatkan
 8. Perubahan Syarat dan Ketentuan: Kami berhak untuk mengubah syarat dan ketentuan penggunaan aplikasi "Salaam Ustadz" sewaktu-waktu tanpa pemberitahuan terlebih dahulu. Perubahan tersebut akan efektif segera setelah diterbitkan dalam aplikasi.
 
 Dengan menggunakan aplikasi "Salaam Ustadz", pengguna dianggap telah membaca, memahami, dan menyetujui semua syarat dan ketentuan yang tercantum di atas. Jika pengguna tidak menyetujui syarat dan ketentuan ini, disarankan untuk tidak menggunakan aplikasi ini.
+
+### Ketentuan Donasi
+Berikut adalah ketentuan donasi untuk pengguna yang ingin memberikan sumbangan melalui aplikasi "Salaam Ustadz":
+
+1. Tujuan Donasi: Donasi yang diberikan oleh pengguna akan digunakan untuk mendukung pengembangan dan pemeliharaan aplikasi "Salaam Ustadz", termasuk pembaruan teknologi, penyediaan layanan, dan pengelolaan operasional.
+
+2. Metode Pembayaran: Aplikasi "Salaam Ustadz" menyediakan berbagai metode pembayaran yang aman dan terpercaya untuk proses donasi, termasuk kartu kredit, transfer bank, dan metode pembayaran online lainnya.
+
+3. Kesesuaian Hukum: Pengguna bertanggung jawab untuk memastikan bahwa mereka memiliki wewenang yang diperlukan untuk melakukan donasi, dan bahwa tindakan mereka sesuai dengan hukum dan peraturan yang berlaku.
+
+4. Kebijakan Pengembalian Dana: Donasi yang telah diberikan bersifat final dan tidak dapat dikembalikan, kecuali jika terjadi kesalahan transaksi yang dapat dipertanggungjawabkan oleh pihak aplikasi "Salaam Ustadz".
+
+5. Transparansi Penggunaan Dana: Aplikasi "Salaam Ustadz" akan berkomitmen untuk memberikan transparansi dalam penggunaan dana donasi. Laporan keuangan akan diterbitkan secara berkala untuk memberikan informasi tentang bagaimana dana donasi digunakan.
+
+6. Penghargaan dan Pengakuan: Pengguna yang memberikan donasi akan dihargai dan diakui secara tertulis, kecuali jika mereka memilih untuk tetap anonim.
+
+7. Pengaturan Pajak: Pengguna diharapkan memahami bahwa donasi yang mereka berikan mungkin dikenakan pajak sesuai dengan peraturan pajak yang berlaku di wilayah hukum mereka. Pengguna disarankan untuk berkonsultasi dengan penasihat pajak mereka sendiri terkait implikasi pajak dari donasi mereka.
+
+8. Perubahan Ketentuan: Ketentuan donasi ini dapat direvisi atau diperbarui sewaktu-waktu tanpa pemberitahuan terlebih dahulu. Perubahan tersebut akan berlaku segera setelah diterbitkan dalam aplikasi.
+
+Dengan melakukan donasi melalui aplikasi "Salaam Ustadz", pengguna dianggap telah membaca, memahami, dan menyetujui semua ketentuan yang tercantum di atas. Jika pengguna tidak setuju dengan ketentuan ini, disarankan untuk tidak melakukan donasi melalui aplikasi ini.
