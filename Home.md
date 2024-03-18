@@ -10,6 +10,70 @@ Salaam Ustadz adalah sebuah inovatif layanan aplikasi konsultasi keagamaan yang 
 Kami berkomitmen untuk menyediakan platform yang aman dan terpercaya bagi pengguna untuk berdialog tentang berbagai aspek kehidupan keagamaan mereka. Melalu
 i Salaam Ustadz, pengguna dapat dengan nyaman mengajukan pertanyaan, mendapatkan nasehat keagamaan, serta mengeksplorasi pemahaman agama Islam secara lebih mendalam. Kami percaya bahwa melalui teknologi, kami dapat memfasilitasi konektivitas antara para pencari ilmu dan ahli agama, serta memberikan kontribusi positif dalam memperkuat landasan spiritual masyarakat. Salaam Ustadz, menjadi panduan kehidupan keagamaan Anda.
 
+### Kebijakan Privasi
+**Kebijakan Privasi**
+
+Kebijakan privasi ini berlaku untuk aplikasi SalaamUstadz (selanjutnya disebut sebagai "Aplikasi") untuk perangkat mobile yang dibuat oleh Teguh Muhammad Ridwan (selanjutnya disebut sebagai "Penyedia Layanan") sebagai layanan Gratis. Layanan ini dimaksudkan untuk digunakan "SEBAGAIMANA ADANYA".
+
+**Pengumpulan dan Penggunaan Informasi**
+
+Aplikasi mengumpulkan informasi saat Anda mengunduh dan menggunakannya. Informasi ini dapat mencakup informasi seperti
+
+- Alamat Protokol Internet perangkat Anda (misalnya alamat IP)
+- Halaman Aplikasi yang Anda kunjungi, waktu dan tanggal kunjungan Anda, waktu yang dihabiskan pada halaman tersebut
+- Waktu yang dihabiskan pada Aplikasi
+- Sistem operasi yang Anda gunakan pada perangkat mobile Anda
+
+... dan lainnya.
+
+Penyedia Layanan dapat menggunakan informasi yang Anda berikan untuk menghubungi Anda dari waktu ke waktu untuk memberi Anda informasi penting, pemberitahuan yang diperlukan, dan promosi pemasaran.
+
+Untuk pengalaman yang lebih baik saat menggunakan Aplikasi, Penyedia Layanan mungkin meminta Anda untuk memberikan beberapa informasi pribadi yang dapat diidentifikasi. Informasi yang diminta oleh Penyedia Layanan akan disimpan oleh mereka dan digunakan seperti yang dijelaskan dalam kebijakan privasi ini.
+
+**Akses Pihak Ketiga**
+
+Hanya data teragregasi dan anonim yang secara berkala dikirimkan ke layanan eksternal untuk membantu Penyedia Layanan dalam meningkatkan Aplikasi dan layanan mereka. Penyedia Layanan dapat membagikan informasi Anda dengan pihak ketiga sesuai dengan yang dijelaskan dalam pernyataan privasi ini.
+
+Harap dicatat bahwa Aplikasi menggunakan layanan pihak ketiga yang memiliki Kebijakan Privasi mereka sendiri tentang penanganan data. Berikut adalah tautan ke Kebijakan Privasi penyedia layanan pihak ketiga yang digunakan oleh Aplikasi:
+
+- [Layanan Google Play](https://www.google.com/policies/privacy/)
+- [Google Analytics for Firebase](https://firebase.google.com/support/privacy)
+- [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
+
+Penyedia Layanan dapat mengungkapkan Informasi yang Diberikan oleh Pengguna dan Informasi yang Dikumpulkan Secara Otomatis:
+
+- sesuai dengan hukum, seperti untuk mematuhi surat perintah pengadilan, atau proses hukum serupa;
+- ketika mereka percaya dengan itikad baik bahwa pengungkapan tersebut diperlukan untuk melindungi hak-hak mereka, melindungi keamanan Anda atau keamanan orang lain, menyelidiki penipuan, atau menanggapi permintaan pemerintah;
+- dengan penyedia layanan tepercaya mereka yang bekerja atas nama mereka, tidak memiliki penggunaan independen atas informasi yang kami ungkapkan kepada mereka, dan telah setuju untuk mematuhi aturan yang ditetapkan dalam pernyataan privasi ini.
+
+**Hak Pilih**
+
+Anda dapat menghentikan semua pengumpulan informasi oleh Aplikasi dengan mudah dengan menghapusnya. Anda dapat menggunakan proses penghapusan standar yang mungkin tersedia sebagai bagian dari perangkat mobile Anda atau melalui pasar atau jaringan aplikasi seluler.
+
+**Kebijakan Retensi Data**
+
+Penyedia Layanan akan menyimpan data yang Diberikan oleh Pengguna selama Anda menggunakan Aplikasi dan untuk waktu yang wajar setelahnya. Jika Anda ingin mereka menghapus Data yang Diberikan oleh Pengguna yang Anda berikan melalui Aplikasi, silakan hubungi mereka di salaamustadz@gmail.com dan mereka akan menanggapi dalam waktu yang wajar.
+
+**Anak-anak**
+
+Penyedia Layanan tidak menggunakan Aplikasi untuk sengaja meminta data dari atau memasarkan kepada anak di bawah usia 13 tahun.
+
+Aplikasi tidak ditujukan kepada siapa pun di bawah usia 13 tahun. Penyedia Layanan tidak sengaja mengumpulkan informasi pribadi dari anak di bawah usia 13 tahun. Jika Penyedia Layanan mengetahui bahwa seorang anak di bawah usia 13 tahun telah memberi kami informasi pribadi, Penyedia Layanan akan segera menghapusnya dari server mereka. Jika Anda adalah orang tua atau wali dan Anda menyadari bahwa anak Anda telah memberi kami informasi pribadi, harap hubungi Penyedia Layanan (salaamustadz@gmail.com) agar mereka dapat mengambil tindakan yang diperlukan.
+
+**Keamanan**
+
+Penyedia Layanan peduli tentang menjaga kerahasiaan informasi Anda. Penyedia Layanan memberikan perlindungan fisik, elektronik, dan prosedural untuk melindungi informasi yang mereka proses dan pertahankan.
+
+**Perubahan**
+
+Kebijakan Privasi ini dapat diperbarui dari waktu ke waktu atas alasan apa pun. Penyedia Layanan akan memberi tahu Anda tentang setiap perubahan pada Kebijakan Privasi dengan memperbarui halaman ini dengan Kebijakan Privasi yang baru. Anda disarankan untuk berkonsultasi dengan Kebijakan Privasi ini secara teratur untuk setiap perubahan, karena penggunaan yang terus berlanjut dianggap persetujuan atas semua perubahan.
+
+Kebijakan privasi ini efektif mulai 18 Maret 2024
+
+**Persetujuan Anda**
+
+Dengan menggunakan Aplikasi, Anda menyetujui pemrosesan informasi Anda sebagaimana diatur dalam Kebijakan Privasi ini sekarang dan yang akan diubah oleh kami.
+
 ### Syarat dan Ketentuan
 1. Ketentuan Penggunaan: Dengan mengunduh dan menggunakan aplikasi "Salaam Ustadz", pengguna setuju untuk tunduk pada semua syarat dan ketentuan yang tercantum di sini.
 
