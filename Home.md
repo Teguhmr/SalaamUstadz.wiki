@@ -10,8 +10,6 @@ Salaam Ustadz adalah sebuah inovatif layanan aplikasi konsultasi keagamaan yang 
 Kami berkomitmen untuk menyediakan platform yang aman dan terpercaya bagi pengguna untuk berdialog tentang berbagai aspek kehidupan keagamaan mereka. Melalui Salaam Ustadz, pengguna dapat dengan nyaman mengajukan pertanyaan, mendapatkan nasehat keagamaan, serta mengeksplorasi pemahaman agama Islam secara lebih mendalam. Kami percaya bahwa melalui teknologi, kami dapat memfasilitasi konektivitas antara para pencari ilmu dan ahli agama, serta memberikan kontribusi positif dalam memperkuat landasan spiritual masyarakat. Salaam Ustadz, menjadi panduan kehidupan keagamaan Anda.
 
 ### Kebijakan Privasi
-**Kebijakan Privasi**
-
 Kebijakan privasi ini berlaku untuk aplikasi SalaamUstadz (selanjutnya disebut sebagai "Aplikasi") untuk perangkat mobile yang dibuat oleh Teguh Muhammad Ridwan (selanjutnya disebut sebagai "Penyedia Layanan") sebagai layanan Gratis. Layanan ini dimaksudkan untuk digunakan "Sebagaimana Mestinya".
 
 **Pengumpulan dan Penggunaan Informasi**
