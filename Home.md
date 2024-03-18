@@ -13,7 +13,7 @@ i Salaam Ustadz, pengguna dapat dengan nyaman mengajukan pertanyaan, mendapatkan
 ### Kebijakan Privasi
 **Kebijakan Privasi**
 
-Kebijakan privasi ini berlaku untuk aplikasi SalaamUstadz (selanjutnya disebut sebagai "Aplikasi") untuk perangkat mobile yang dibuat oleh Teguh Muhammad Ridwan (selanjutnya disebut sebagai "Penyedia Layanan") sebagai layanan Gratis. Layanan ini dimaksudkan untuk digunakan "SEBAGAIMANA ADANYA".
+Kebijakan privasi ini berlaku untuk aplikasi SalaamUstadz (selanjutnya disebut sebagai "Aplikasi") untuk perangkat mobile yang dibuat oleh Teguh Muhammad Ridwan (selanjutnya disebut sebagai "Penyedia Layanan") sebagai layanan Gratis. Layanan ini dimaksudkan untuk digunakan "Sebagaimana Mestinya".
 
 **Pengumpulan dan Penggunaan Informasi**
 
